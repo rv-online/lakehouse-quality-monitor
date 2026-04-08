@@ -1,0 +1,4 @@
+{"dataset_id": "d_orders", "owner": "growth", "freshness_hours": 2, "null_rate": 0.01}
+{"dataset_id": "d_marketing", "owner": "marketing", "freshness_hours": 27, "null_rate": 0.16}
+{"dataset_id": "d_billing", "owner": "finance", "freshness_hours": 4, "null_rate": 0.02}
+{"dataset_id": "d_sessions", "owner": "product", "freshness_hours": 51, "null_rate": 0.09}
