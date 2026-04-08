@@ -1,21 +1,29 @@
 # Lakehouse Quality Monitor
 
-Python analytics project for dataset quality scoring. It packages a small but reviewable workflow with deterministic scoring, JSON outputs, and unit tests.
+Python monitoring project for checking lakehouse datasets, surfacing quality regressions, and summarizing operational health.
 
-## What It Shows
+## Why This Exists
 
-- freshness, completeness, and ownership-driven data reliability
-- clear ingestion and summarization logic
-- CLI entrypoint and test coverage
+Framed like a data-platform guardrail service that helps teams spot silent regressions before dashboards and models drift.
 
-## Run
+## What This Demonstrates
+
+- health checks around data completeness and stability
+- quality summaries that read like operational reports
+- repeatable validation logic instead of ad hoc scripts
+
+## Architecture
+
+1. dataset observations are loaded into quality checks
+1. rules classify failures, warnings, and healthy signals
+1. summary outputs package the results for downstream monitoring
+
+## Run It
 
 ```bash
-python -m src.analyzer --input data/datasets.ndjson --output out/report.json
+python -m unittest
 ```
 
-## Test
+## Verification
 
-```bash
-python -m unittest discover -s tests
-```
+Use `python -m unittest` to validate monitoring and classification behavior.
